@@ -1,0 +1,16 @@
+version: 2
+# Dependabot version updates: weekly, one grouped PR per ecosystem. Security fixes are
+# grouped the same way. A Dependabot PR is never merged unreviewed (hermes-ops#18).
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: weekly, day: sunday, time: "06:00", timezone: Asia/Jerusalem}
+    open-pull-requests-limit: 3
+    groups:
+      actions: {patterns: ["*"]}
+  - package-ecosystem: npm
+    directory: /
+    schedule: {interval: weekly, day: sunday, time: "06:00", timezone: Asia/Jerusalem}
+    open-pull-requests-limit: 3
+    groups:
+      npm-minor-and-patch: {update-types: [minor, patch]}
