@@ -48,7 +48,7 @@
     "node": ">=24.0.0"
   },
   "dependencies": {
-    "@faker-js/faker": "10.3.0",
+    "@faker-js/faker": "10.5.0",
     "cheerio": "1.2.0",
     "node-fetch": "3.3.2",
     "puppeteer": "24.37.5",
